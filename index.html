@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leave Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Login Page -->
+    <div id="login-page" class="login-container">
+        <h2>Login</h2>
+        <input type="email" id="email" placeholder="Enter Email">
+        <input type="password" id="password" placeholder="Enter Password">
+        <button onclick="login()">Login</button>
+    </div>
+
+    <!-- Popup Message -->
+    <div id="popup" class="popup"></div>
+
+    <!-- Dashboard Heading & Navbar -->
+    <div id="dashboard-heading" class="dashboard-heading" style="display: none;">Dashboard</div>
+    <div id="navbar" class="navbar" style="display: none;">
+        <a href="#">Pending Work</a>
+        <a href="#">Attendance</a>
+        <a href="#" onclick="showLeaveForm()">Request for Leave</a>
+    </div>
+
+    <!-- Employee Dashboard -->
+    <div id="dashboard" class="container" style="display: none;">
+        <div id="employee-list"></div>
+    </div>
+
+    <!-- Leave Request Form -->
+    <div id="leave-form" class="container">
+        <h2>Leave Request Form</h2>
+        <input type="text" id="leave-type" placeholder="Leave Type">
+        <input type="date" id="start-date">
+        <input type="date" id="end-date">
+        <textarea id="reason" placeholder="Reason for Leave"></textarea>
+        <textarea id="address" placeholder="Your Address"></textarea>
+        <input type="text" id="contact-number" placeholder="Contact Number">
+        <button onclick="submitLeave()">Submit Request</button>
+    </div>
+
+    <!-- Loading Animation -->
+    <div id="loading" class="loading"></div>
+
+    <!-- Leave Approved Icon -->
+    <div id="leave-approved" class="leave-approved">
+        ✔ Leave Approved
+    </div>
+    <script src="script.js"></script>
+    
+
+</body>
+</html>
